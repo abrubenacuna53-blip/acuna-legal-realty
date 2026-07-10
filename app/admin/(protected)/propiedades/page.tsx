@@ -45,7 +45,7 @@ export default async function AdminPropertiesPage() {
 
       {properties?.length === 0 && !error && (
         <p className="mt-10 text-center text-text-gray">
-          Aún no hay propiedades. Crea la primera con el botón "Nueva propiedad".
+          Aún no hay propiedades. Crea la primera con el botón &quot;Nueva propiedad&quot;.
         </p>
       )}
 

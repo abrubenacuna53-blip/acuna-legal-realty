@@ -30,7 +30,7 @@ export default async function PropertyPreviewPage({ params }: PageProps) {
     <div>
       <div className="border-b border-amber-500/40 bg-amber-500/10 px-6 py-3 text-center text-sm text-amber-400">
         Vista previa administrativa — esta página no es pública hasta que la
-        propiedad esté marcada como "Publicada".
+        propiedad esté marcada como &quot;Publicada&quot;.
       </div>
       <PropertyDetailView
         property={property as Property}

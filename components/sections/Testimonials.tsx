@@ -32,7 +32,7 @@ export function Testimonials() {
                   ))}
                 </div>
                 <p className="mt-5 flex-1 text-sm italic leading-relaxed text-black/60">
-                  "Testimonio pendiente de aprobación."
+                  &quot;Testimonio pendiente de aprobación.&quot;
                 </p>
                 <p className="mt-5 text-sm font-semibold text-black/80">
                   Cliente pendiente de identificar

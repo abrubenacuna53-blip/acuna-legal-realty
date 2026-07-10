@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="ring" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#E9CE8C"/>
+      <stop offset="45%" stop-color="#C8A45A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9CE8C"/>
+      <stop offset="50%" stop-color="#C8A45A"/>
+      <stop offset="100%" stop-color="#8A6A2F"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="98" fill="#0A0A0A"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="url(#ring)" stroke-width="3.5"/>
+
+  <!-- Monograma: dos triángulos anidados con conector superior -->
+  <polygon points="100,34 148,118 52,118" fill="none" stroke="url(#mark)" stroke-width="5" stroke-linejoin="round"/>
+  <polygon points="100,60 128,110 72,110" fill="none" stroke="url(#mark)" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="100" y1="34" x2="100" y2="60" stroke="url(#mark)" stroke-width="4"/>
+
+  <text x="100" y="148" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-weight="700" font-size="22" letter-spacing="2" fill="url(#mark)">ACUÑA</text>
+
+  <line x1="58" y1="167" x2="78" y2="167" stroke="url(#mark)" stroke-width="1"/>
+  <text x="100" y="170.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" letter-spacing="1.6" fill="#C8A45A">LEGAL &amp; REALTY</text>
+  <line x1="122" y1="167" x2="142" y2="167" stroke="url(#mark)" stroke-width="1"/>
+</svg>

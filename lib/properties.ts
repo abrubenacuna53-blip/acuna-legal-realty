@@ -103,7 +103,8 @@ export async function getFilterOptions(): Promise<{
 
   if (error || !data) return { cities: [], sectors: [] };
 
-  const cities = Array.from(new Set(data.map((d) => d.city))).sort();
-  const sectors = Array.from(new Set(data.map((d) => d.sector))).sort();
+  const rows = data as { city: string; sector: string }[];
+  const cities = Array.from(new Set(rows.map((d) => d.city))).sort();
+  const sectors = Array.from(new Set(rows.map((d) => d.sector))).sort();
   return { cities, sectors };
 }

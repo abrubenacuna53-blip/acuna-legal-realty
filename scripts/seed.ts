@@ -15,7 +15,11 @@ function loadEnvLocal() {
     const content = readFileSync(join(process.cwd(), ".env.local"), "utf-8");
     for (const line of content.split("\n")) {
       const match = line.match(/^([A-Z_][A-Z0-9_]*)=(.*)$/);
-      if (match) process.env[match[1]] = process.env[match[1]] ?? match[2];
+      const key = match?.[1];
+      const value = match?.[2];
+      if (key !== undefined && value !== undefined) {
+        process.env[key] = process.env[key] ?? value;
+      }
     }
   } catch {
     // .env.local no encontrado: se asume que las variables ya están en el entorno.

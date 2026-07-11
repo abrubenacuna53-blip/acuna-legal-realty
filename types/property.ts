@@ -14,16 +14,16 @@ export type PropertyType =
   | "edificio"
   | "finca";
 
-export interface PropertyImage {
+export type PropertyImage = {
   id: string;
   property_id: string;
   image_url: string;
   alt_text: string | null;
   display_order: number;
   created_at: string;
-}
+};
 
-export interface Property {
+export type Property = {
   id: string;
   title: string;
   slug: string;
@@ -53,7 +53,7 @@ export interface Property {
   created_at: string;
   updated_at: string;
   property_images?: PropertyImage[];
-}
+};
 
 export interface PropertyFilters {
   city?: string;
